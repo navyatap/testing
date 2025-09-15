@@ -1,0 +1,87 @@
+{
+  "seasonId": "3275a34c-5257-4396-b884-f200d3b2a9f1",
+  "summary": {
+    "totalFarms": 3,
+    "totalFields": 3,
+    "totalZones": 5
+  },
+  "data": [
+    {
+      "farmId": "a65cf9ff-86db-4663-a93e-5a197420feb5",
+      "farmName": "Test Alliance Seed",
+      "farmDescription": "Alliance seed development farm",
+      "totalArea": 107.1684,
+      "fields": [
+        {
+          "fieldId": "32423c7c-e330-4c62-8f0c-3b88ad12db25",
+          "fieldName": "9 #3",
+          "fieldArea": 36.8834,
+          "zones": [
+            {
+              "zoneId": "27bdb4bf-e4e1-4e55-879c-a4a49854907f",
+              "zoneName": "9 #3 seeds",
+              "zoneType": "monitoring",
+              "zoneArea": 4.02
+            }
+          ],
+          "zoneCount": 1
+        },
+        {
+          "fieldId": "5aa1d399-8baf-4e23-b5c1-408c79804f26",
+          "fieldName": "ks #12",
+          "fieldArea": 70.285,
+          "zones": [
+            {
+              "zoneId": "e13e4cbd-ea90-4399-a661-4cfa71cbfdc6",
+              "zoneName": "ks #12 chips",
+              "zoneType": "monitoring",
+              "zoneArea": 10.34
+            },
+            {
+              "zoneId": "f41bd71d-d540-4978-be3b-9ab32a8f2038",
+              "zoneName": "ks #12 seeds",
+              "zoneType": "monitoring",
+              "zoneArea": 5.38
+            }
+          ],
+          "zoneCount": 2
+        }
+      ]
+    },
+    {
+      "farmId": "cc99383d-7d89-49c4-b6af-cd362ba9de4c",
+      "farmName": "Western Potato - Alliance",
+      "farmDescription": "Western Potato Alliance facility",
+      "totalArea": 0,
+      "fields": []
+    },
+    {
+      "farmId": "ebf85920-d201-4b48-b459-f5f2eb6ae936",
+      "farmName": "Test Holyoke, CO",
+      "farmDescription": "Test facility in Holyoke, Colorado",
+      "totalArea": 39.0359,
+      "fields": [
+        {
+          "fieldId": "3409dcb9-d8de-48f6-b7ab-0dc9c19ba1b9",
+          "fieldName": "1 #2",
+          "fieldArea": 39.0359,
+          "zones": [
+            {
+              "zoneId": "d3a58ef2-593d-430f-8ff9-ed18d54325d9",
+              "zoneName": "1 #2 chips",
+              "zoneType": "monitoring",
+              "zoneArea": 3.4
+            },
+            {
+              "zoneId": "2c497df6-a9d0-4812-b204-f68784e9a270",
+              "zoneName": "1 #2 corn",
+              "zoneType": "monitoring",
+              "zoneArea": 2.19
+            }
+          ],
+          "zoneCount": 2
+        }
+      ]
+    }
+  ]
+}

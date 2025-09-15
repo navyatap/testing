@@ -1,0 +1,35 @@
+2025-09-11 23:33:21,861 [INFO] - ====== WebDriver manager ======
+2025-09-11 23:33:30,652 [INFO] - Get LATEST chromedriver version for google-chrome
+2025-09-11 23:33:30,942 [INFO] - Get LATEST chromedriver version for google-chrome
+2025-09-11 23:33:31,074 [INFO] - Driver [C:\Users\WIN\.wdm\drivers\chromedriver\win64\140.0.7339.82\chromedriver-win32/chromedriver.exe] found in cache
+2025-09-11 23:33:34,419 [INFO] - 🚀 Automation Script Started
+2025-09-11 23:33:34,421 [INFO] - Fetching API token from backend.py...
+2025-09-11 23:33:38,240 [INFO] - API token fetched successfully ✅
+2025-09-11 23:33:38,241 [INFO] - Fetching farms data from API...
+2025-09-11 23:33:39,421 [INFO] - Total Farms fetched from API: 3
+2025-09-11 23:33:39,424 [INFO] - Opening CropTrak website...
+2025-09-11 23:34:19,882 [INFO] - Logging in...
+2025-09-11 23:35:25,113 [INFO] - Login successful ✅
+2025-09-11 23:35:25,114 [INFO] - Navigating to Worklists...
+2025-09-11 23:35:41,004 [INFO] - Navigation successful ✅
+2025-09-11 23:35:41,020 [WARNING] - Year 2026 is NOT found ❌
+2025-09-11 23:35:46,168 [INFO] - Clicked on 'Asset Management'
+2025-09-11 23:35:48,351 [INFO] - Applied Asset Management filter ✅
+2025-09-11 23:35:58,489 [INFO] - Opened Create Fields ✅
+2025-09-11 23:36:08,491 [INFO] - Extracting farms from system...
+2025-09-11 23:36:09,569 [INFO] - Matching Farms: 2
+2025-09-11 23:36:09,570 [INFO] - Farms in API but Missing in System: 1
+2025-09-11 23:36:09,571 [INFO] - Farms in System but Missing in API: 4
+2025-09-11 23:36:09,571 [INFO] - Processing Farm: Alliance - Seed | Total Fields: 2
+2025-09-11 23:36:09,749 [INFO] - [1/2] Opening form for field: ks #12
+2025-09-11 23:36:21,291 [INFO] - Existing data found → Clicking Add New
+2025-09-11 23:36:26,668 [INFO] - Entered value: 26 ks #12
+2025-09-11 23:36:47,778 [INFO] - [2/2] Opening form for field: Tap Test 9 #3
+2025-09-11 23:36:59,682 [INFO] - Existing data found → Clicking Add New
+2025-09-11 23:37:05,111 [INFO] - Entered value: 26 Tap Test 9 #3
+2025-09-11 23:37:21,373 [INFO] - Processing Farm: Holyoke, CO | Total Fields: 1
+2025-09-11 23:37:21,864 [INFO] - [1/1] Opening form for field: 1 #2
+2025-09-11 23:37:33,381 [INFO] - Existing data found → Clicking Add New
+2025-09-11 23:37:38,942 [INFO] - Entered value: 26 1 #2
+2025-09-11 23:38:04,802 [INFO] - 📧 Email sent successfully!
+2025-09-11 23:38:04,802 [INFO] - 🎯 Script completed successfully!
